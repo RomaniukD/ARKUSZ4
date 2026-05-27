@@ -1,0 +1,5 @@
+kw1 = "SELECT id, imie, nazwisko FROM 'maturzysta' WHERE szkola = "T3" ORDER BY nazwisko;";
+kw2 = "SELECT DISTINCT przedmiot FROM `arkusz`;";
+kw3 = "SELECT MAX(rok) as 'najmłodszy', MIN(rok) as 'najstarszy' FROM `arkusz`;";
+kw4 = "SELECT m.id, AVG(w.punkty) as 'Wynik' FROM `maturzysta` m INNER JOIN wynik w ON m.id=w.maturzysta_id GROUP BY m.id ORDER BY Wynik DESC LIMIT 1;";
+kw5 = "SELECT a.rok, a.sesja, a.przedmiot, w.punkty FROM `arkusz` a INNER JOIN wynik w ON a.symbol=w.symbol WHERE w.maturzysta_id = 31;";
